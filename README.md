@@ -32,6 +32,7 @@ Games live at [games.hackatoa.com](https://games.hackatoa.com) — self-hosted o
 
 | Project | Stack | Description |
 |---|---|---|
+| [drone-racer](https://github.com/Hackatoan/drone-racer) | TypeScript · Three.js · WebSocket · Postgres | Fast 3D FPV drone racing — replay-verified leaderboards, hourly knockout tournaments, team PvP and a community map editor · [drone.hackatoa.com](https://drone.hackatoa.com) |
 | [lucky-chips-casino](https://github.com/Hackatoan/lucky-chips-casino) | Node · SQLite · Firebase Auth | Play-money casino — 27 games incl. Texas Hold'em, strategy coach, card-counting trainer, shared-dealer tables and bots · [casino.hackatoa.com](https://casino.hackatoa.com) |
 | [infinisweeper](https://github.com/Hackatoan/infinisweeper) | JS · Firebase | Infinite minesweeper with a global leaderboard · [infinisweeper.hackatoa.com](https://infinisweeper.hackatoa.com) |
 | [1v1-minesweeper](https://github.com/Hackatoan/1v1-minesweeper) | Next.js · Docker | Real-time competitive minesweeper · [1v1sw.hackatoa.com](https://1v1sw.hackatoa.com) |
